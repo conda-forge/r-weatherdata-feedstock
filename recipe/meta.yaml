@@ -4,7 +4,7 @@
 
 package:
   name: r-weatherdata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: weatherData_{{ version }}.tar.gz
@@ -15,7 +15,7 @@ source:
 
 build:
   noarch: generic
-  number: 1006
+  number: 1007
 
   rpaths:
     - lib/R/lib/
